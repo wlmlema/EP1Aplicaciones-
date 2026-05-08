@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="WilliamLemaExamen.Views.ResumenPage"
+             Title="ResumenPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+
+            <Label x:Name="lblUsuario" Text="Usuario conectado: " FontAttributes="Bold" HorizontalOptions="Center"/>
+            <Label Text="RESUMEN" Style="{StaticResource TituloAzul}" />
+
+            <Grid ColumnDefinitions="Auto,*"
+          RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+          ColumnSpacing="10" RowSpacing="8">
+
+                <Label Grid.Row="0" Grid.Column="0" Text="Nombre:"/>
+                <Label Grid.Row="0" Grid.Column="1" x:Name="lblNombre"/>
+
+                <Label Grid.Row="1" Grid.Column="0" Text="Apellido:"/>
+                <Label Grid.Row="1" Grid.Column="1" x:Name="lblApellido"/>
+
+                <Label Grid.Row="2" Grid.Column="0" Text="VA:"/>
+                <Label Grid.Row="2" Grid.Column="1" x:Name="lblVA"/>
+
+                <Label Grid.Row="3" Grid.Column="0" Text="Fecha:"/>
+                <Label Grid.Row="3" Grid.Column="1" x:Name="lblFecha"/>
+
+                <Label Grid.Row="4" Grid.Column="0" Text="Ciudad:"/>
+                <Label Grid.Row="4" Grid.Column="1" x:Name="lblCiudad"/>
+
+                <Label Grid.Row="5" Grid.Column="0" Text="Monto Inicial:"/>
+                <Label Grid.Row="5" Grid.Column="1" x:Name="lblInicial"/>
+
+                <Label Grid.Row="6" Grid.Column="0" Text="Cuota mensual:"/>
+                <Label Grid.Row="6" Grid.Column="1" x:Name="lblCuota"/>
+
+                <Label Grid.Row="7" Grid.Column="0" Text="Pago Total:"/>
+                <Label Grid.Row="7" Grid.Column="1" x:Name="lblTotal" FontAttributes="Bold"/>
+            </Grid>
+
+            <Button Text="Cerrar sesión" Clicked="BtnCerrarSesion_Clicked" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
